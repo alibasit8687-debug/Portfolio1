@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title></title>Portfolio
+</head>
+<body class="bg-gray-200 text-gray-800">
+
+<!-- ✅ Navbar -->
+<nav class="bg-red-600 text-white shadow-md">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+
+    <h1 class="text-lg md:text-xl font-bold">Portfolio</h1>
+
+    <ul class="flex gap-4 md:gap-8 text-sm md:text-base">
+      <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+      <li><a href="#services" class="hover:text-yellow-300">Services</a></li>
+      <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<!-- ✅ Hero -->
+<section class="text-center py-14 md:py-20 bg-blue-500 text-white px-4">
+
+  <h2 class="text-2xl md:text-4xl font-bold mb-4">
+    Hi, My Name Is Muhammad Basit <br>
+    I'm a Web Developer
+  </h2>
+
+  <p class="mb-6 text-sm md:text-lg">
+    HTML, CSS, Tailwind CSS & Basic JavaScript
+  </p>
+
+  <a href="#contact"
+  class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 inline-block">
+    Contact Me
+  </a>
+
+  <p class="mt-6 text-sm md:text-lg">
+    📞 0323-8778543 <br>
+    📞 0314-6739372 <br>
+    📧 raisahab2773@gmail.com
+  </p>
+
+</section>
+
+<!-- ✅ About -->
+<section id="about" class="max-w-6xl mx-auto px-4 py-14 bg-green-400">
+
+  <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center">
+    About Me
+  </h2>
+
+  <p class="text-center max-w-3xl mx-auto text-sm md:text-base">
+    Main aik web developer hoon jo clean aur responsive websites banata hoon.
+    Mera focus simple aur user-friendly design hota hai.
+  </p>
+
+</section>
+
+<!-- ✅ Services -->
+<section id="services" class="bg-white py-14">
+
+  <div class="max-w-6xl mx-auto px-4">
+
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-10">
+      My Services
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <div class="p-6 shadow rounded text-center">
+        <h3 class="text-lg md:text-xl font-semibold mb-2">
+          Website Design
+        </h3>
+        <p>Simple aur modern website design</p>
+      </div>
+
+      <div class="p-6 shadow rounded text-center">
+        <h3 class="text-lg md:text-xl font-semibold mb-2">
+          Landing Pages
+        </h3>
+        <p>Business aur portfolio landing pages</p>
+      </div>
+
+      <div class="p-6 shadow rounded text-center">
+        <h3 class="text-lg md:text-xl font-semibold mb-2">
+          Responsive Layout
+        </h3>
+        <p>Mobile, tablet aur desktop friendly design</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ✅ Contact (EMAIL WORKING) -->
+<section id="contact" class="max-w-6xl mx-auto px-4 py-14">
+
+  <h2 class="text-2xl md:text-3xl font-bold text-center mb-8">
+    Contact Me
+  </h2>
+
+  <!-- ⭐ IMPORTANT: Replace xxxxx -->
+  <form action="https://formspree.io/f/xykdjdal" method="POST"
+  class="max-w-xl mx-auto bg-white p-6 md:p-8 shadow rounded">
+
+    <input type="text" name="name" required
+    placeholder="Your Name"
+    class="w-full border px-4 py-2 rounded mb-4">
+
+    <input type="email" name="email" required
+    placeholder="Your Email"
+    class="w-full border px-4 py-2 rounded mb-4">
+
+    <textarea name="message" rows="4" required
+    placeholder="Your Message"
+    class="w-full border px-4 py-2 rounded mb-4"></textarea>
+
+    <!-- Send -->
+    <button type="submit"
+    class="w-full bg-yellow-600 text-white py-3 rounded mb-3 hover:bg-yellow-700">
+      Send Message
+    </button>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/923238778543" target="_blank"
+    class="block w-full text-center bg-green-500 text-white py-3 rounded mb-3 hover:bg-green-600">
+      💬 Chat on WhatsApp
+    </a>
+
+    <a href="https://wa.me/923146739372" target="_blank"
+    class="block w-full text-center bg-red-500 text-white py-3 rounded hover:bg-red-600">
+      💬 Chat on WhatsApp
+    </a>
+
+  </form>
+
+</section>
+
+<!-- ✅ Footer -->
+<footer class="bg-gray-800 text-white text-center py-6">
+
+  <p class="text-sm md:text-base">
+    📞 0323-8778543 | 📞 0314-6739372 <br>
+    📧 raisahab2773@gmail.com
+  </p>
+
+  <p class="mt-2 text-sm">
+    © 2026 | Muhammad Basit
+  </p>
+
+</footer>
+
+</body>
+</html>
